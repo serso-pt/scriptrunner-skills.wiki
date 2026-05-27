@@ -49,4 +49,4 @@ To make it work, do the following:
 After setting it up, your LLM can directly access the repository, which can be helpful instead of having to copy and paste code into and out of the Cloud editor!
 
 ---
-_**Disclaimer:** This article did use AI for it's content._
+_**Disclaimer:** This article did use AI for it's written content._
