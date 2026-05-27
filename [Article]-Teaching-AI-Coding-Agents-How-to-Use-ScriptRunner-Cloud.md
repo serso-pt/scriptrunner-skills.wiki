@@ -55,4 +55,4 @@ The purpose is for a normal (Atlassian) user, that uses _Claude Code_, _Codex_, 
 This wasn't made just for me; it's for all of us who use it every day. I'm eager to see your commits, to improve these skills!
 
 ---
-***Disclaimer**: This article did not use any AI for it's content.*
+***Disclaimer**: This article did not use any AI for it's written content.*
