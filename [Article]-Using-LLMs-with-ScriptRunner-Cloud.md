@@ -47,3 +47,6 @@ To make it work, do the following:
 > Be aware that **not all ScriptRunner features are yet supported by the deployment tool** before transferring your entire workflow. It's still necessary to set up UI Fragments, JQL Functions, and Script Fragments by hand in the ScriptRunner Cloud UI!
 
 After setting it up, your LLM can directly access the repository, which can be helpful instead of having to copy and paste code into and out of the Cloud editor!
+
+---
+Disclaimer: This article did use AI for it's content.
