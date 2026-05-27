@@ -53,3 +53,6 @@ To conclude, what is the primary reason of this repo?
 The purpose is for a normal (Atlassian) user, that uses _Claude Code_, _Codex_, _Opencode_ or any other AI Coding Agent to be able to install, configure both the Rovo MCP and these ScriptRunner skills without too much effort.
 
 This wasn't made just for me; it's for all of us who use it every day. I'm eager to see your commits, to improve these skills!
+
+---
+***Disclaimer**: This article did not use any AI for it's content.*
