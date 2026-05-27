@@ -1,7 +1,7 @@
 <img src="https://media.licdn.com/dms/image/v2/D4E12AQFrbjzAS2ljqA/article-cover_image-shrink_720_1280/B4EZ5RldM6I0AQ-/0/1779485241490?e=1781740800&v=beta&t=zWBOeEof9pLxx6EEvINM9Uanx5p-PAe4n8wBvciify0" alt="Cover Image">
 
 ## The tool
-**ScriptRunner** is one of the best tools available for the Atlassian ecosystem. Previously, I wrote (on a _basic level_) on how to integrate your development suite with an _AI LLM_ model, by using a _repository_ that they provide, tailored for the migration of the on-premise solution to the Cloud ones. But this was just the _prerequisite_ for what I want to share now.
+**ScriptRunner** is one of the best tools available for the Atlassian ecosystem. [Previously](https://github.com/serso-pt/scriptrunner-skills/wiki/%5BArticle%5D-Using-LLMs-with-ScriptRunner-Cloud), I wrote (on a _basic level_) on how to integrate your development suite with an _AI LLM_ model, by using a _repository_ that they provide, tailored for the migration of the on-premise solution to the Cloud ones. But this was just the _prerequisite_ for what I want to share now.
 
 ## Rules & Knowledge
 
